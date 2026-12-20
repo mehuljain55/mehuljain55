@@ -1,7 +1,7 @@
 # Hi, I'm Mehul Jain 👋
 
-**Full Stack Engineer** · Java 17 · Spring Boot · React · Microservices · Kafka · AWS
-📍 Indore, India (open to relocation) · 💼 Software Engineer @ StylSmyth
+**Full Stack Engineer** · Java 17 · Spring Boot · React · Microservices · Kafka · AWS  
+📍 Mumbai, India · 💼 Software Engineer @ StylSmyth
 
 I build secure, event-driven backend systems and the React front ends that sit on top of them — currently focused on API security, RBAC and SSO for production platforms.
 
