@@ -14,7 +14,8 @@ I build secure, event-driven backend systems and the React front ends that sit o
 
 | | |
 |---|---|
-| 🏭 **4 factories, 400+ concurrent users** | PlantPulse — production, inventory & supply-chain backend on AWS |
+| 🏭 **4 facilities, 400+ concurrent users** | Balaji Blossoms warehouse, HR/payroll and sales platforms |
+| 🧩 **133 PRs, ~10 production systems** | Full-stack client work for 4 clients via Morich Technologies |
 | 🧾 **500+ daily transactions, 93% fewer data discrepancies** | Billing POS with real-time inventory reconciliation |
 | ⚡ **+40% traffic capacity, −35% response time** | Spring Boot performance tuning (indexing, pooling, query design) |
 | 🔁 **−40% deployment time** | GitHub Actions CI/CD with built-in quality & security gates |
@@ -50,11 +51,15 @@ I build secure, event-driven backend systems and the React front ends that sit o
 - Transaction-processing backend handling **500+ billing transactions a day** under concurrent load
 - Real-time inventory management & reconciliation that cut data discrepancies by **93%**
 
-### 🏭 PlantPulse — Balaji Blossoms Pvt Ltd *(client work, private repos)*
-`Java` `Spring Boot` `PostgreSQL` `OAuth 2.0` `AWS`
-- Event-driven backend for production, inventory and supply-chain workflows, with financial sync to Tally ERP
-- OAuth 2.0 + role-based access across **4 manufacturing facilities and 400+ concurrent users**
-- Active contributor via merged PRs to the Warehouse, HRIS and SQA services ([@Morich-Technologies-Private-Limited](https://github.com/Morich-Technologies-Private-Limited))
+### 🏭 Client work — [Morich Technologies](https://github.com/Morich-Technologies-Private-Limited) *(private repos · 133 PRs)*
+`Spring Boot` `React` `React Native (Expo)` `Flutter` `MySQL` `JWT` `GitHub Actions`
+
+Full-stack delivery of ~10 production systems for 4 clients: Spring Boot APIs, React web apps, mobile apps, CI/CD and server provisioning.
+- **Balaji Blossoms Warehouse:** multi-store inventory with stock transfers, supervisor returns & approvals, expiry reminders and admin dashboards; Expo mobile app for Android & iOS
+- **Balaji Blossoms HRIS:** attendance, payroll cycles, contract-labour timesheets, Excel/PDF registers; eSSL biometric device sync; Flutter mobile app
+- **Balaji Blossoms Sales (SQA):** plant reservations, quotations, invoicing & collections with **Tally ERP sync**
+- **Platform:** gateway app routing every front end, GitHub Actions deploy + rollback pipelines, VPS provisioning and DB-migration workflows
+- **Shree Resin** company website + admin CMS · **Nursery management** app (vendors, payments, PDF invoicing)
 
 ### 🔎 [Investigation Management System](https://github.com/mehuljain55/ims-backend)
 `Spring Boot` `React` · [backend](https://github.com/mehuljain55/ims-backend) · [client](https://github.com/mehuljain55/ims-client)
